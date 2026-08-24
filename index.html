@@ -1,0 +1,143 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sushi Restaurant - Home</title>
+    <link rel="stylesheet" href="design/home.css">
+</head>
+
+<body>
+    <!-- MAIN LAYOUT -->
+    <div class="main-layout">
+
+        <!-- HEADER -->
+        <header class="header" >
+            <!-- LOGO -->
+            <div class="logo reveal delay-1">
+                <h1>SUSHI</h1>
+                <h2>RESTAURANT</h2>
+            </div>
+            <!-- NAVIGATION-->
+            <nav class="navigation reveal delay-2" >
+                <ul>
+                    <li><button class="btn-nav active" onclick="goToPage('index.html')">HOME</button></li>
+                    <li><button class="btn-nav" onclick="goToPage('menu.html')">MENU</button></li>
+                    <li><button class="btn-nav" onclick="goToPage('reservation.html')">RESERVATION</button></li>
+                    <li><button class="btn-nav" onclick="goToPage('about.html')">ABOUT US</button></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- HERO SECTION -->
+        <section class="hero-section">
+            <!-- LEFT SIDE -->
+            <div class="hero-section-left reveal delay-3">
+                <img class="hero-img-sticks" src="images/Chopsticks_and_Sushi.png" alt="sticks">
+            </div>
+            <!-- RIGHT SIDE -->
+            <div class="hero-section-right reveal delay-4">
+                <!-- HEADING -->
+                <div class="heading">
+                    <div class="heading-text">
+                        <h1 class="english">SUSHI ROOTED IN TRADITION</h1>
+                        <h1 class="japanese">伝統に基づく寿司</h1>
+                    </div>
+                </div>
+                <!-- DESCRIPTION -->
+                <div class="description">
+                    <img src="icons/Description Dots.svg" alt="dots">
+                    <p>Authentic sushi, prepared with time-honored Japanese craft, where each dish reflects a deep
+                        respect
+                        for tradition, precision, and the natural flavor of every ingredient.</p>
+                </div>
+                <div class="action-buttons">
+                    <!-- RESERVATION -->
+                    <button class="btn-reservation" onclick="goToPage('reservation.html')">MAKE RESERVATION</button>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- MENU SHOWCASE -->
+        <section class="menu-section reveal delay-5">
+            <div class="menu-title">
+                <img src="images/Bowl.png" alt="bowl">
+                <h2>POPULAR MENU ITEMS</h2>
+            </div>
+            <!-- NIGIRI -->
+            <div class="menu-items">
+                <img src="images/Sushi.png" alt="sushi">
+                <div class="category">
+                    <h3>NIGIRI</h3>
+                    <table>
+                        <tr>
+                            <td class="item">Salmon Nigiri</td>
+                            <td class="price">.......... N$ 45</td>
+                        </tr>
+                        <tr>
+                            <td class="item">Tuna Nigiri</td>
+                            <td class="price">.......... N$ 48</td>
+                        </tr>
+                        <tr>
+                            <td class="item">Shrimp Nigiri</td>
+                            <td class="price">.......... N$ 42</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+            <!-- MAKI ROLLS -->
+            <div class="menu-items">
+                <div class="category">
+                    <h3>MAKI</h3>
+                    <table>
+                        <tr>
+                            <td class="item">California Roll</td>
+                            <td class="price">.......... N$ 65</td>
+                        </tr>
+                        <tr>
+                            <td class="item">Spicy Tuna Roll</td>
+                            <td class="price">.......... N$ 70</td>
+                        </tr>
+                        <tr>
+                            <td class="item">Cucumber Roll</td>
+                            <td class="price">.......... N$ 55</td>
+                        </tr>
+                    </table>
+                </div>
+                <img src="images/Small_Sushi.png" alt="sushi">
+            </div>
+            <!-- MENU -->
+            <button class="btn-menu" onclick="goToPage('menu.html')">VIEW MENU</button>
+        </section>
+
+    </div>
+
+    <!-- ABOUT SECTION -->
+    <section class="about-section reveal delay-6">
+        <img src="images/Big_Fish.png" alt="big fish">
+        <div class="about-text">
+            <h3 class="english">OUR PHILOSOPHY</h3>
+            <h3 class="japanese">私たちの哲学</h3>
+            <p>Rooted in Japanese tradition, our approach to sushi is guided by precision, patience, and respect for
+                every ingredient. We believe the finest flavors emerge through simplicity and careful preparation.
+            </p>
+            <button class="btn-learn-more" onclick="goToPage('about.html')">LEARN MORE</button>
+        </div>
+    </section>
+
+    <!-- SOCIAL MEDIA LINKS -->
+        <section class="social-media reveal delay-7">
+            <ul>
+                <li><button><img src="icons/instagram.svg" alt="instagram"></button></li>
+                <li><button><img src="icons/facebook.svg" alt="facebook"></button></li>
+                <li><button><img src="icons/x.svg" alt="x" width="20" height="20"></button></li>
+            </ul>
+            <div class="footer">© 2026 Sushi Restaurant. All rights reserved. | sushideligh@info.com | City Street,
+                Windhoek, 123</div>
+        </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

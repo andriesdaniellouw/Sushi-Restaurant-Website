@@ -1,0 +1,299 @@
+/* FONT */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300..700;1,300..700&family=Noto+Sans+JP:wght@100..900&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap');
+
+/* COLOUR PALLETES */
+:root {
+    --cream: #FCE2D1;
+    --ink: #656766;
+    --salmon: #ff746a;
+}
+
+body {
+    background-color: var(--cream);
+    background-image: url("https://www.transparenttextures.com/patterns/concrete-wall.png");
+
+    overflow-x: hidden;
+}
+
+/* =============
+ LOAD ANIMATION
+============= */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(10px);
+}
+
+.page-loaded .reveal {
+    opacity: 1;
+    transform: translateY(0);
+    transition:
+        opacity 0.6s ease,
+        transform 0.6s ease;
+}
+
+.page-loaded .delay-1 {
+    transition-delay: 240ms;
+}
+
+.page-loaded .delay-2 {
+    transition-delay: 480ms;
+}
+
+.page-loaded .delay-3 {
+    transition-delay: 720ms;
+}
+
+.page-loaded .delay-4 {
+    transition-delay: 960ms;
+}
+
+.page-loaded .delay-5 {
+    transition-delay: 1100ms;
+}
+
+.page-loaded .delay-6 {
+    transition-delay: 1340ms;
+}
+
+.page-loaded .delay-7 {
+    transition-delay: 1580ms;
+}
+
+.page-loaded .delay-8 {
+    transition-delay: 1720ms;
+}
+
+/* ============== */
+
+.header {
+
+    display: flex;
+
+
+    position: absolute;
+    top: 20px;
+    left: 20px;
+}
+
+/* LOGO */
+.logo {
+    border: 2px solid var(--ink);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    padding: 0 5px;
+}
+
+.logo h1 {
+    color: var(--salmon);
+    font-family: "Noto Sans JP", sans-serif;
+    font-weight: 800;
+    font-size: 30px;
+    letter-spacing: 8px;
+
+    margin: 0;
+    padding: 0;
+}
+
+.logo h2 {
+    color: var(--ink);
+    border-top: 2px solid var(--ink);
+    font-family: "Noto Sans JP", sans-serif;
+    font-weight: 400;
+    font-size: 15px;
+    letter-spacing: 4px;
+
+    margin: 0;
+    padding: 0;
+    padding-top: 1px;
+}
+
+
+/* CONFIRMATION */
+
+.confirmation {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+
+    width: 85%;
+
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translateX(-50%) translateY(-50%);
+}
+
+.confirmation img {
+    width: 175px;
+    height: 175px;
+    object-fit: contain;
+}
+
+.confirmation-text {
+    font-family: "Noto Sans JP", sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.japanese {
+    color: var(--salmon);
+    border-bottom: 4px solid var(--salmon);
+    font-size: 35px;
+}
+
+.reservation {
+    color: var(--ink);
+    font-size: 22px;
+    margin: 0;
+}
+
+.email {
+    color: var(--salmon);
+    font-size: 20px;
+    margin: 0;
+}
+
+
+.btn-home {
+    background: var(--salmon);
+    color: var(--cream);
+    border: 3px solid var(--salmon);
+
+    font-size: 25px;
+
+    position: absolute;
+    right: 20px;
+    top: 10px;
+
+    margin-top: 35px;
+
+    transition: 0.6s ease;
+}
+
+.btn-home:hover {
+    background: var(--cream);
+    color: var(--salmon);
+
+    transform: scale(0.95);
+    transition: 0.6s ease;
+
+    cursor: pointer;
+}
+
+
+/* SOCIAL MEDIA */
+.social-media {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    position: absolute;
+    gap: 1rem;
+
+    width: 100%;
+
+    bottom: 0;
+    left: 0;
+
+    z-index: 10;
+}
+
+ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+
+    gap: 2rem;
+}
+
+
+.social-media ul {
+    gap: 1rem;
+}
+
+.social-media button {
+    background: var(--ink);
+    border: none;
+    border-radius: 50%;
+    padding: 5px;
+
+    transition: 0.5s ease;
+}
+
+.social-media button:hover {
+    transform: scale(0.95);
+    transition: 0.5s ease;
+
+    cursor: pointer;
+}
+
+.social-media img {
+    width: 22px;
+    height: 22px;
+}
+
+.footer {
+    color: var(--ink);
+    border-bottom: 3px solid var(--ink);
+
+    font-family: "Source Sans 3", sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+
+    width: fit-content;
+
+    margin: auto 25px;
+}
+
+/* ===== MOBILE RESOLUTION ===== */
+@media screen and (max-width: 480px) {
+
+    .btn-home {
+        font-size: 20px;
+
+        position: absolute;
+        left: 20px;
+        top: 75px;
+        width: fit-content;
+    }
+
+    .confirmation img {
+        width: 175px;
+        height: 200px;
+        object-fit: contain;
+        padding-right: 15px;
+        margin: 0;
+    }
+
+
+    .japanese {
+       
+        font-size: 22px;
+        margin-bottom: 5px;
+    }
+
+    .reservation {
+        color: var(--ink);
+        font-size: 20px;
+        margin: 0;
+    }
+
+    .email {
+        color: var(--salmon);
+        font-size: 18px;
+        margin: 0;
+    }
+
+    .footer {
+        border: none;
+    }
+}

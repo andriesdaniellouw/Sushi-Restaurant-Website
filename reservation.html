@@ -1,0 +1,115 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sushi Restaurant - Reservation</title>
+    <link rel="stylesheet" href="design/reservation.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <!-- LOGO -->
+        <div class="logo reveal delay-1">
+            <h1>SUSHI</h1>
+            <h2>RESTAURANT</h2>
+        </div>
+        <!-- NAVIGATION-->
+        <nav class="navigation reveal delay-2">
+            <ul>
+                <li><button class="btn-nav" onclick="goToPage('index.html')">HOME</button></li>
+                <li><button class="btn-nav" onclick="goToPage('menu.html')">MENU</button></li>
+                <li><button class="btn-nav active" onclick="goToPage('reservation.html')">RESERVATION</button></li>
+                <li><button class="btn-nav" onclick="goToPage('about.html')">ABOUT US</button></li>
+            </ul>
+        </nav>
+        <!-- MENU TITLE -->
+        <div class="reservation-title reveal delay-3">
+            <img src="images/Fish.png" alt="soya">
+            <h1>MAKE A RESERVATION</h1>
+        </div>
+    </header>
+    <button class="btn-about-us reveal delay-3" onclick="goToPage('about.html')">LEARN MORE ABOUT US</button>
+
+    <div class="layout">
+        <!-- RESERVATION -->
+        <form class="reservation-form reveal delay-4">
+            <br>
+            <!-- FULL NAME -->
+            <label for="fullname" class="reveal delay-5">FULL NAME</label>
+            <input type="text" name="fullname" id="fullname" required class="reveal delay-5"> <br>
+            <!-- EMAIL -->
+            <label for="email" class="reveal delay-6">EMAIL</label>
+            <input type="email" name="email" id="email" required class="reveal delay-6"> <br>
+            <!-- PHONE NUMBER -->
+            <label for="phone-number" class="reveal delay-7">PHONE NUMBER</label>
+            <input type="number" name="phone-number" id="phone-number" required class="reveal delay-7"> <br>
+            <div class="date-time">
+                <!-- DATE -->
+                <label for="date" class="reveal delay-8">DATE</label>
+                <input type="date" name="date" id="date" required class="reveal delay-8"> <br>
+                <!-- TIME -->
+                <label for="time" class="reveal delay-8">TIME</label>
+                <input type="time" name="time" id="time" required class="reveal delay-8"> <br>
+            </div>
+            <!-- NUMBER OF GUESTS -->
+            <label for="guests" class="reveal delay-9">NUMBER OF GUESTS</label>
+            <select name="guests" id="guests" required class="reveal delay-9">
+                <option value="">SELECT</option>
+                <option> 1 </option>
+                <option> 2 </option>
+                <option> 3 </option>
+                <option> 4 </option>
+                <option> 5 </option>
+                <option> 6+ </option>
+            </select> <br>
+            <!-- SPECIAL REQUESTS -->
+            <label for="special-request" class="reveal delay-10">SPECIAL REQUESR</label>
+            <textarea name="special-request" id="special-request"
+                placeholder="Allergies, clelebrations, seating preferences..." class="reveal delay-10"></textarea>
+            <br>
+            <button class="btn-confirm" id="btn-confirm" type="submit" disabled>CONFIRM RESERVATION</button>
+            <br>
+        </form>
+
+        <!-- HERO SECTION -->
+        <div class="hero-section">
+            <div class="hero-layout">
+                <p class="reveal delay-4">
+                    Reserve your table and experience authentic 
+                    Japanese sushi crafted with care, balance, and 
+                    respect for tradition.
+                </p>
+                <div class="hero-sub-layout">
+                    <div class="hero-text">
+                        <h1 class="japanese reveal delay-5">JAPANESE</h1>
+                        <h1 class="sushi reveal delay-6">SUSHI</h1>
+                    </div>
+                    <h1 class="japanese-sushi reveal delay-7">寿司</h1>
+                    <button class="btn-menu reveal delay-8" onclick="goToPage('menu.html')">VIEW MENU</button>
+                    <img src="images/Sushi.png" alt="sushi" class="sushi-img reveal delay-11">
+                    <img src="images/Shrimp.png" alt="shrimp" class="shrimp reveal delay-10">
+                    <img src="images/Sushi_Platter.png" alt="platter" class="platter reveal delay-9">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SOCIAL MEDIA LINKS -->
+    <section class="social-media reveal delay-11">
+        <ul>
+            <li><button><img src="icons/instagram.svg" alt="instagram"></button></li>
+            <li><button><img src="icons/facebook.svg" alt="facebook"></button></li>
+            <li><button><img src="icons/x.svg" alt="x" width="20" height="20"></button></li>
+        </ul>
+        <div class="footer">© 2026 Sushi Restaurant. All rights reserved. | sushideligh@info.com | City Street,
+            Windhoek, 123</div>
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
